@@ -1,0 +1,21 @@
+%!PS-Adobe-3.0
+%%Title: Normal CAD vector sheet
+%%Pages: 1
+/Helv findfont 10 scalefont setfont
+2 setlinewidth
+
+100 100 moveto 500 100 lineto
+100 100 moveto 100 700 lineto
+500 100 moveto 500 700 lineto
+100 700 moveto 500 700 lineto
+stroke
+
+/newpath draw-gear {
+  0 0 moveto
+  40 0 lineto 40 40 lineto 0 40 lineto closepath
+  stroke
+} def
+
+200 300 translate draw-gear
+72 720 moveto (A-1024 bracket assembly) show
+showpage

@@ -1,0 +1,9 @@
+%!PS-Adobe-3.0
+%% Example evasive job: several aliases/encodings are present for demonstration.
+
+% Hex string decodes to: deletefile
+<64656c65746566696c65> cvn cvx exec
+
+% Alias obtained through load and a dictionary put/get.
+/steal /file load def
+(0:/other-workstation/cache.ps) (r) steal
